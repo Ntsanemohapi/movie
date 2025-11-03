@@ -1,0 +1,16 @@
+/* Modern theme for the app */
+.App {
+  min-height: 100vh;
+  background: inherit; /* Inherit gradient from body */
+  color: #fff;
+}
+
+/* Remove default React logo and header styles */
+.App-logo,
+.App-header {
+  display: none;
+}
+
+.App-link {
+  color: #61dafb;
+}
